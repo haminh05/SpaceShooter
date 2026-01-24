@@ -7,9 +7,9 @@ public class Bonus : MonoBehaviour {
     {
         if (collision.tag == "Player") 
         {
-            if (PlayerShooting.instance.weaponPower < PlayerShooting.instance.maxweaponPower)
+            if (PlayerShootings.instance.weaponPower < PlayerShootings.instance.maxweaponPower)
             {
-                PlayerShooting.instance.weaponPower++;
+                PlayerShootings.instance.weaponPower++;
             }
             Destroy(gameObject);
         }

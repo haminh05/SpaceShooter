@@ -235,6 +235,7 @@ GameObject:
   - component: {fileID: 598134122}
   - component: {fileID: 598134121}
   - component: {fileID: 598134123}
+  - component: {fileID: 598134124}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -329,6 +330,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d86cb6123f7890d47a780277cb7289fa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
+--- !u!114 &598134124
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 598134120}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6e8c2dee0088f5499bea07f75528afd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerShooting
+  bulletPrefabs: {fileID: 5618308481589924792, guid: 2bad6213a6840b146884f4fd2e3c9f1a,
+    type: 3}
+  shootingInterval: 0.1
 --- !u!1 &752445543
 GameObject:
   m_ObjectHideFlags: 0
