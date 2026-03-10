@@ -5,6 +5,8 @@ public class Health : MonoBehaviour
     public GameObject explosionPrefab;
     public int defaultHealthPoint;
     private int healthPoint;
+
+    public System.Action onDead;
     private void Start()
     {
         healthPoint = defaultHealthPoint;
@@ -17,6 +19,8 @@ public class Health : MonoBehaviour
         transform.rotation);
         Destroy(explosion, 1);
         Destroy(gameObject);
+
+        onDead?.Invoke();
     }
     public void TakeDamage(int damage)
     {
